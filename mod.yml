@@ -1,0 +1,8 @@
+title: Luχ Emblem
+description: Because I just can't let go.
+assets:
+- name: remastered/itempic/item-226.imd/-0.dds
+  method: copy
+  platform: pc
+  source:
+  - name: randoseed-mod-files/objectives/completionmark.dds

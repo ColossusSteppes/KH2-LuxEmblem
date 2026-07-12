@@ -6,3 +6,8 @@ assets:
   platform: pc
   source:
   - name: randoseed-mod-files/objectives/completionmark.dds
+- name: remastered/itempic/item-230.imd/-0.dds #Lucky Emblem (Letter)
+  platform: pc
+  method: copy
+  source:
+  - name: apcompan/itempic/LE.dds
